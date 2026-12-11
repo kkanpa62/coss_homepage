@@ -58,6 +58,16 @@ export const outlets = {
   economysci: { ko: '이코노미사이언스', ja: 'エコノミーサイエンス' },
   dealsite: { ko: '딜사이트', ja: 'ディールサイト' },
   newstnt: { ko: '뉴스티앤티', ja: 'ニュースT&T' },
+  kbench: { ko: 'K벤치', ja: 'Ｋベンチ' },
+  legaltimes: { ko: '리걸타임즈', ja: 'リーガルタイムズ' },
+  thetoday: { ko: '더투데이', ja: 'ザ・トゥデイ' },
+  insight: { ko: '인사이트', ja: 'インサイト' },
+  srtimes: { ko: 'SR타임스', ja: 'SRタイムス' },
+  intn: { ko: '일간NTN', ja: '日刊NTN' },
+  ilyoseoul: { ko: '일요서울', ja: '日曜ソウル' },
+  wikitree: { ko: '위키트리', ja: 'ウィキツリー' },
+  bizw: { ko: '비즈월드', ja: 'ビズワールド' },
+  mbn: { ko: 'MBN', ja: 'MBN' },
 
   // 원문 대신 연결하는 관련 기사 매체
   etoday: { ko: '이투데이', ja: 'イートゥデイ' },
@@ -66,6 +76,7 @@ export const outlets = {
   newswire: { ko: '뉴스와이어', ja: 'ニュースワイヤー' },
   patentnews: { ko: '특허뉴스', ja: '特許ニュース' },
   kcia: { ko: '대한화장품협회', ja: '大韓化粧品協会' },
+  kpinews: { ko: 'KPI뉴스', ja: 'KPIニュース' },
 } as const satisfies Record<string, Record<Locale, string>>;
 
 export type OutletId = keyof typeof outlets;
